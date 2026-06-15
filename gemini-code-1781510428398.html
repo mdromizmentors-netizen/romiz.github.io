@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romiz | Professional Video Editor</title>
+    <style>
+        /* Cinematic and Dark Studio Aesthetic */
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #0a0a0a; /* Deep dark background */
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%);
+            padding: 6rem 2rem;
+            text-align: center;
+            border-bottom: 1px solid #333;
+        }
+        
+        header h1 {
+            margin: 0;
+            font-size: 3.5rem;
+            letter-spacing: 2px;
+            color: #ffffff;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        
+        header p {
+            margin-top: 15px;
+            font-size: 1.2rem;
+            font-weight: 300;
+            color: #b3b3b3;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 5rem 2rem;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 3rem;
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+        .expertise-grid {
+            display: flex;
+            gap: 30px;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .expertise-card {
+            background: #141414;
+            padding: 40px 30px;
+            border-radius: 8px;
+            border: 1px solid #222;
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .expertise-card:hover {
+            transform: translateY(-10px);
+            border-color: #555;
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.05);
+        }
+
+        .expertise-card h3 {
+            color: #ffffff;
+            margin-top: 0;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .expertise-card p {
+            color: #999;
+            font-size: 1rem;
+        }
+
+        .video-reel {
+            background-color: #111;
+            padding: 4rem 2rem;
+            text-align: center;
+            border-top: 1px solid #222;
+            border-bottom: 1px solid #222;
+        }
+
+        .reel-placeholder {
+            max-width: 800px;
+            height: 450px;
+            margin: 0 auto;
+            background-color: #222;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            color: #666;
+            font-style: italic;
+            border: 2px dashed #444;
+        }
+
+        footer {
+            text-align: center;
+            padding: 5rem 2rem;
+            background-color: #0a0a0a;
+            color: #ffffff;
+        }
+
+        footer p {
+            color: #b3b3b3;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        /* Call to Action (CTA) Button */
+        .cta-btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: #ffffff;
+            color: #000000;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-btn:hover {
+            background-color: #b3b3b3;
+            transform: scale(1.05);
+        }
+
+        @media (max-width: 768px) {
+            .expertise-grid {
+                flex-direction: column;
+            }
+            header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Romiz</h1>
+        <p>Professional Video Editor | Crafting Cinematic Visuals & Engaging Motion Design</p>
+    </header>
+
+    <div class="video-reel">
+        <h2>Showreel</h2>
+        <div class="reel-placeholder">
+            [Embed your best YouTube/Vimeo Showreel Here]
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>My Expertise</h2>
+        
+        <div class="expertise-grid">
+            <div class="expertise-card">
+                <h3>Cinematic B-Rolls</h3>
+                <p>High-end cinematic video production with a focus on lighting, smooth transitions, and studio-quality aesthetics.</p>
+            </div>
+            
+            <div class="expertise-card">
+                <h3>Vertical 9:16 Formats</h3>
+                <p>Optimized, fast-paced editing tailored for maximum engagement on modern social media platforms.</p>
+            </div>
+            
+            <div class="expertise-card">
+                <h3>Motion & 3D UI</h3>
+                <p>Dynamic motion design and 3D UI animations that bring digital concepts to life seamlessly.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <h2>Let's Create Something Amazing</h2>
+        <p>Looking for a professional edit that tells your story perfectly? Let's discuss your next project.</p>
+        <!-- ETA CTA Section -->
+        <a href="mailto:your.email@example.com" class="cta-btn">Reach Out To Me</a>
+    </footer>
+
+</body>
+</html>
