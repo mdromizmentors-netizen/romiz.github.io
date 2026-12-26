@@ -1,202 +1,218 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Romiz | Professional Video Editor</title>
-    <style>
-        /* Cinematic and Dark Studio Aesthetic */
-        body {
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #0a0a0a; /* Deep dark background */
-            color: #e0e0e0;
-            line-height: 1.6;
-        }
-        
-        header {
-            background: linear-gradient(135deg, #111111 0%, #1a1a1a 100%);
-            padding: 6rem 2rem;
-            text-align: center;
-            border-bottom: 1px solid #333;
-        }
-        
-        header h1 {
-            margin: 0;
-            font-size: 3.5rem;
-            letter-spacing: 2px;
-            color: #ffffff;
-            font-weight: 700;
-            text-transform: uppercase;
-        }
-        
-        header p {
-            margin-top: 15px;
-            font-size: 1.2rem;
-            font-weight: 300;
-            color: #b3b3b3;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 5rem 2rem;
-        }
-
-        h2 {
-            text-align: center;
-            font-size: 2.2rem;
-            margin-bottom: 3rem;
-            color: #ffffff;
-            letter-spacing: 1px;
-        }
-
-        .expertise-grid {
-            display: flex;
-            gap: 30px;
-            justify-content: space-between;
-            flex-wrap: wrap;
-        }
-
-        .expertise-card {
-            background: #141414;
-            padding: 40px 30px;
-            border-radius: 8px;
-            border: 1px solid #222;
-            flex: 1;
-            min-width: 250px;
-            text-align: center;
-            transition: all 0.3s ease;
-        }
-
-        .expertise-card:hover {
-            transform: translateY(-10px);
-            border-color: #555;
-            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.05);
-        }
-
-        .expertise-card h3 {
-            color: #ffffff;
-            margin-top: 0;
-            font-size: 1.5rem;
-            margin-bottom: 15px;
-        }
-
-        .expertise-card p {
-            color: #999;
-            font-size: 1rem;
-        }
-
-        .video-reel {
-            background-color: #111;
-            padding: 4rem 2rem;
-            text-align: center;
-            border-top: 1px solid #222;
-            border-bottom: 1px solid #222;
-        }
-
-        .reel-placeholder {
-            max-width: 800px;
-            height: 450px;
-            margin: 0 auto;
-            background-color: #222;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 8px;
-            color: #666;
-            font-style: italic;
-            border: 2px dashed #444;
-        }
-
-        footer {
-            text-align: center;
-            padding: 5rem 2rem;
-            background-color: #0a0a0a;
-            color: #ffffff;
-        }
-
-        footer p {
-            color: #b3b3b3;
-            font-size: 1.1rem;
-            margin-bottom: 30px;
-        }
-
-        /* Call to Action (CTA) Button */
-        .cta-btn {
-            display: inline-block;
-            padding: 15px 40px;
-            background-color: #ffffff;
-            color: #000000;
-            text-decoration: none;
-            border-radius: 4px;
-            font-size: 1.1rem;
-            font-weight: bold;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            transition: all 0.3s ease;
-        }
-
-        .cta-btn:hover {
-            background-color: #b3b3b3;
-            transform: scale(1.05);
-        }
-
-        @media (max-width: 768px) {
-            .expertise-grid {
-                flex-direction: column;
-            }
-            header h1 {
-                font-size: 2.5rem;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Editor Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#050810;--navy-3:#0d1530;--orange:#FF6B1A;--white:#fff;--muted:rgba(255,255,255,.62);--glass:rgba(255,255,255,.04);--line:rgba(255,255,255,.09);--display:'Space Grotesk',sans-serif}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(ellipse 80% 50% at 10% 0%,rgba(255,107,26,.10),transparent 60%),radial-gradient(ellipse 60% 50% at 100% 60%,rgba(20,40,120,.35),transparent 60%),var(--navy);color:var(--white);font-family:Inter,sans-serif;line-height:1.7;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1150px;margin:0 auto;padding:0 1.5rem}
+nav{position:fixed;inset:0 0 auto 0;height:64px;z-index:50;background:rgba(5,8,16,.82);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+nav .wrap{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:var(--display);font-weight:700}
+.logo i{color:var(--orange);font-style:normal}
+.links{display:flex;gap:2rem;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.links a:hover{color:var(--orange)}
+.btn{display:inline-block;padding:13px 26px;border-radius:8px;font-size:14px;font-weight:700;border:1px solid var(--orange);transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 26px rgba(255,107,26,.3)}
+.btn.solid{background:var(--orange);color:var(--navy)}
+.btn.ghost{border-color:var(--line)}
+nav .btn{padding:7px 16px;font-size:12px}
+header{min-height:92vh;display:flex;align-items:center;padding:7rem 0 4rem}
+header .wrap{width:100%}
+.eyebrow{color:var(--orange);font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;margin-bottom:1rem}
+h1{font-family:var(--display);font-size:clamp(2.5rem,7vw,5rem);line-height:1.06;letter-spacing:-.03em;margin-bottom:1.5rem}
+h1 span{color:var(--orange)}
+.sub{color:var(--muted);max-width:560px;font-size:1.08rem;margin-bottom:2.2rem}
+.actions{display:flex;gap:1rem;flex-wrap:wrap}
+.timeline{margin-top:4rem;border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--glass);position:relative;overflow:hidden}
+.track{display:flex;gap:4px;height:22px;margin:4px 0}
+.track b{border-radius:4px;background:var(--navy-3)}
+.track b.o{background:rgba(255,107,26,.55)}
+.playhead{position:absolute;top:0;bottom:0;width:2px;background:var(--orange);animation:play 9s linear infinite}
+@keyframes play{from{left:0}to{left:100%}}
+section{padding:5.5rem 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.02em;margin-bottom:2rem}
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:2rem}
+.filters button{background:var(--glass);border:1px solid var(--line);color:var(--muted);border-radius:50px;padding:8px 18px;cursor:pointer;font:500 13px Inter,sans-serif}
+.filters button.on{background:var(--orange);border-color:var(--orange);color:var(--navy);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.3s}
+.card:hover{border-color:rgba(255,107,26,.45);transform:translateY(-4px)}
+.work{cursor:pointer;text-align:left;color:inherit;font:inherit;width:100%}
+.thumb{aspect-ratio:16/9;background:linear-gradient(135deg,var(--navy-3),#1b1020);position:relative}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;border:2px solid var(--orange);background:rgba(5,8,16,.7);display:flex;align-items:center;justify-content:center;color:var(--orange)}
+.body{padding:1.25rem 1.4rem}
+.tag{color:var(--orange);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+h3{font-family:var(--display);font-size:1.08rem;margin:.3rem 0}
+.body p{color:var(--muted);font-size:13.5px}
+.pills{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.pills span{border:1px solid var(--line);border-radius:50px;padding:8px 18px;font-size:13px;color:var(--muted)}
+.cta{text-align:center}
+.cta .actions{justify-content:center}
+.cta .sub{margin-inline:auto}
+footer{border-top:1px solid var(--line);padding:2rem 0;font-size:13px;color:var(--muted);text-align:center}
+.lightbox{position:fixed;inset:0;z-index:99;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:1rem}
+.lightbox.on{display:flex}
+.frame{width:min(960px,100%);aspect-ratio:16/9}
+.frame.tall{width:min(400px,100%,48vh);aspect-ratio:9/16}
+.frame iframe{width:100%;height:100%;border:0;border-radius:12px}
+.close{position:absolute;top:16px;right:20px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#111;color:#fff;cursor:pointer;font-size:18px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}.links{display:none}section{padding:4rem 0}}
+@media(prefers-reduced-motion:reduce){.playhead{animation:none}html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
 
-    <header>
-        <h1>Romiz</h1>
-        <p>Professional Video Editor | Crafting Cinematic Visuals & Engaging Motion Design</p>
-    </header>
+<nav><div class="wrap">
+  <a href="#" class="logo"><span data-name></span><i>.</i></a>
+  <div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a></div>
+  <a class="btn" href="#contact">Hire Me</a>
+</div></nav>
 
-    <div class="video-reel">
-        <h2>Showreel</h2>
-        <div class="reel-placeholder">
-            [Embed your best YouTube/Vimeo Showreel Here]
-        </div>
-    </div>
+<header><div class="wrap">
+  <div class="eyebrow">Video Editor · Motion Graphics</div>
+  <h1>Every cut keeps<br>them <span>watching.</span></h1>
+  <p class="sub">Hi, I'm <strong data-name></strong>. I edit short-form, long-form and ad videos with clean pacing, sharp sound and motion graphics that tell your story.</p>
+  <div class="actions"><a class="btn solid" href="#work">Watch My Work</a><a class="btn ghost" href="#contact">Start a Project</a></div>
+  <div class="timeline" aria-hidden="true">
+    <div class="track"><b style="flex:2"></b><b class="o" style="flex:3"></b><b style="flex:1"></b><b class="o" style="flex:2"></b><b style="flex:3"></b></div>
+    <div class="track"><b class="o" style="flex:1"></b><b style="flex:4"></b><b class="o" style="flex:2"></b><b style="flex:2"></b></div>
+    <div class="playhead"></div>
+  </div>
+</div></header>
 
-    <div class="container">
-        <h2>My Expertise</h2>
-        
-        <div class="expertise-grid">
-            <div class="expertise-card">
-                <h3>Cinematic B-Rolls</h3>
-                <p>High-end cinematic video production with a focus on lighting, smooth transitions, and studio-quality aesthetics.</p>
-            </div>
-            
-            <div class="expertise-card">
-                <h3>Vertical 9:16 Formats</h3>
-                <p>Optimized, fast-paced editing tailored for maximum engagement on modern social media platforms.</p>
-            </div>
-            
-            <div class="expertise-card">
-                <h3>Motion & 3D UI</h3>
-                <p>Dynamic motion design and 3D UI animations that bring digital concepts to life seamlessly.</p>
-            </div>
-        </div>
-    </div>
+<section id="work"><div class="wrap">
+  <div class="eyebrow">Portfolio</div>
+  <h2>Selected work</h2>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
 
-    <footer>
-        <h2>Let's Create Something Amazing</h2>
-        <p>Looking for a professional edit that tells your story perfectly? Let's discuss your next project.</p>
-        <!-- ETA CTA Section -->
-        <a href="mailto:your.email@example.com" class="cta-btn">Reach Out To Me</a>
-    </footer>
+<section id="services"><div class="wrap">
+  <div class="eyebrow">What I do</div>
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="card body"><div class="tag">01</div><h3>Short-form Editing</h3><p>Reels, Shorts and TikToks with strong hooks, captions and fast pacing.</p></div>
+    <div class="card body"><div class="tag">02</div><h3>Long-form Editing</h3><p>YouTube videos, podcasts and interviews that are clear and easy to follow.</p></div>
+    <div class="card body"><div class="tag">03</div><h3>Ad Creatives</h3><p>Product and brand video ads built around one clear message.</p></div>
+    <div class="card body"><div class="tag">04</div><h3>Motion Graphics</h3><p>Titles, lower thirds, logo animation and explainer elements.</p></div>
+    <div class="card body"><div class="tag">05</div><h3>Color Grading</h3><p>Color correction and a consistent cinematic look.</p></div>
+    <div class="card body"><div class="tag">06</div><h3>Sound Design</h3><p>Audio cleanup, music, sound effects and balanced levels.</p></div>
+  </div>
+  <div class="pills"><span>Premiere Pro</span><span>After Effects</span><span>DaVinci Resolve</span><span>CapCut</span><span>Photoshop</span></div>
+</div></section>
 
+<section id="process"><div class="wrap">
+  <div class="eyebrow">How it works</div>
+  <h2>From raw footage to final video</h2>
+  <div class="grid">
+    <div class="card body"><div class="tag">Step 1</div><h3>Brief</h3><p>You share the footage, references, goal and deadline.</p></div>
+    <div class="card body"><div class="tag">Step 2</div><h3>Edit</h3><p>I build the first cut, then add graphics, color and sound.</p></div>
+    <div class="card body"><div class="tag">Step 3</div><h3>Deliver</h3><p>You send feedback and receive the final files in the format you need.</p></div>
+  </div>
+</div></section>
+
+<section id="contact" class="cta"><div class="wrap">
+  <div class="eyebrow">Let's talk</div>
+  <h2>Have footage? Let's make it shine.</h2>
+  <p class="sub">Tell me about your project.</p>
+  <div class="actions" id="contacts"></div>
+</div></section>
+
+<footer>© <span id="year"></span> <span data-name></span></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Video player">
+  <button class="close" id="close" aria-label="Close">✕</button>
+  <div class="frame" id="frame"></div>
+</div>
+
+<script>
+/* ============ EDIT ONLY THIS PART ============ */
+const ME = {
+  name: "Your Name",
+  email: "",        // e.g. "you@gmail.com"
+  whatsapp: "",     // country code, digits only, e.g. "8801XXXXXXXXX"
+  facebook: "",     // full link
+  linkedin: ""      // full link
+};
+
+/* youtube = the ID after "v=" or "shorts/" in your video link.
+   type: "Long-form", "Shorts", "Ads" or "Motion" (any word becomes a filter).
+   tall: true for vertical videos. */
+const VIDEOS = [
+  { title: "Project title 1", type: "Long-form", youtube: "", tall: false, note: "Short description" },
+  { title: "Project title 2", type: "Shorts",    youtube: "", tall: true,  note: "Short description" },
+  { title: "Project title 3", type: "Ads",       youtube: "", tall: false, note: "Short description" },
+  { title: "Project title 4", type: "Motion",    youtube: "", tall: false, note: "Short description" },
+  { title: "Project title 5", type: "Shorts",    youtube: "", tall: true,  note: "Short description" },
+  { title: "Project title 6", type: "Long-form", youtube: "", tall: false, note: "Short description" }
+];
+/* ============================================= */
+
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+
+document.querySelectorAll('[data-name]').forEach(e => e.textContent = ME.name);
+document.title = ME.name + " — Video Editor";
+$('year').textContent = new Date().getFullYear();
+
+function show(type) {
+  $('grid').replaceChildren(...VIDEOS.filter(v => type === "All" || v.type === type).map(v => {
+    const card = el('button', 'card work');
+    const thumb = el('div', 'thumb');
+    if (v.youtube) {
+      const img = el('img'); img.src = `https://img.youtube.com/vi/${v.youtube}/hqdefault.jpg`; img.alt = v.title; img.loading = 'lazy';
+      thumb.append(img);
+    }
+    thumb.append(el('div', 'play', '▶'));
+    const body = el('div', 'body');
+    body.append(el('div', 'tag', v.type), el('h3', '', v.title), el('p', '', v.youtube ? v.note : "Video coming soon"));
+    card.append(thumb, body);
+    card.onclick = () => open(v);
+    return card;
+  }));
+}
+
+["All", ...new Set(VIDEOS.map(v => v.type))].forEach((type, i) => {
+  const b = el('button', i ? '' : 'on', type);
+  b.onclick = () => { [...$('filters').children].forEach(x => x.classList.toggle('on', x === b)); show(type); };
+  $('filters').append(b);
+});
+show("All");
+
+function open(v) {
+  if (!v.youtube) return;
+  const f = el('iframe'); f.src = `https://www.youtube.com/embed/${v.youtube}?autoplay=1`; f.allow = "autoplay; encrypted-media; fullscreen"; f.title = v.title;
+  $('frame').className = v.tall ? 'frame tall' : 'frame';
+  $('frame').replaceChildren(f);
+  $('lightbox').classList.add('on');
+  document.body.style.overflow = 'hidden';
+}
+function close_() { $('lightbox').classList.remove('on'); $('frame').replaceChildren(); document.body.style.overflow = ''; }
+$('close').onclick = close_;
+$('lightbox').onclick = e => { if (e.target === $('lightbox')) close_(); };
+document.addEventListener('keydown', e => { if (e.key === 'Escape') close_(); });
+
+const links = [
+  ME.whatsapp && ["WhatsApp", "https://wa.me/" + ME.whatsapp],
+  ME.email && ["Email Me", "mailto:" + ME.email],
+  ME.facebook && ["Facebook", ME.facebook],
+  ME.linkedin && ["LinkedIn", ME.linkedin]
+].filter(Boolean);
+if (!links.length) $('contacts').append(el('p', 'sub', "Contact details coming soon."));
+links.forEach(([label, href], i) => {
+  const a = el('a', i ? 'btn ghost' : 'btn solid', label); a.href = href;
+  if (href.startsWith('http')) { a.target = '_blank'; a.rel = 'noopener'; }
+  $('contacts').append(a);
+});
+</script>
 </body>
 </html>
